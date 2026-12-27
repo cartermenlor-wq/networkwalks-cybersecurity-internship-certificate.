@@ -1,4 +1,3 @@
-# networkwalks-cybersecurity-internship-certificate.
 # 🏆 NetworkWalks Cybersecurity Internship Certificate
 
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
